@@ -38,3 +38,4 @@ The specifications for the physical table & controller electronics are: <br>
 	</ul>
 </ul>
 
+![SainSmart ST-v3 Wiring Diagram](https://github.com/ccwtruck/LinuxCNC-4x4-PlasmaTable/blob/main/Stainsmart_Breakout_ST-V3_Board.pdf)
